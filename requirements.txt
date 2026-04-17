@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+joblib
+fastapi
+uvicorn
+streamlit
+jupyter
+notebook
