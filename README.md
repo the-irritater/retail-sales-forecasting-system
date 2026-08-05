@@ -18,7 +18,7 @@ This project implements expanding-window walk-forward cross-validation to evalua
 ### Model Evaluation Results
 
 | Forecasting Model | Feature Engineering | RMSE | MAE | Error Reduction vs Baseline |
-|---|---|---|---|---|
+|-|-|-|-|-|
 | Naive Persistence Baseline | Last Known Value ($Sales_{t-1}$) | 185.40 | 142.10 | 0.0% |
 | Linear Regression + Lags | Lags 1 & 7, 7-Day Rolling Mean, DayOfWeek | 52.30 | 41.20 | 71.8% |
 | XGBoost Regressor | Lags 1, 7, 14, Rolling Stats, Promotional Flags | 48.10 | 37.50 | 74.1% |
