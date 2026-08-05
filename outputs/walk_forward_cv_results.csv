@@ -1,0 +1,3 @@
+Model,RMSE,MAE,Error_Reduction_Pct
+Naive Persistence Baseline (Lag 1),179.5,151.64,0.0%
+Linear Regression + Seasonality Lags,64.6,51.34,64.0%
